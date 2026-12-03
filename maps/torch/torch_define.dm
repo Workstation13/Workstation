@@ -1,6 +1,6 @@
 /datum/map/torch
 	name = "\improper Torch"
-	full_name = "\improper SEV Torch"
+	full_name = "\improper NEV Torch"
 	path = "torch"
 	flags = MAP_HAS_BRANCH | MAP_HAS_RANK
 	config_path = "config/torch_config.txt"
@@ -11,29 +11,30 @@
 	accessible_z_levels = list("1"=1,"2"=3,"3"=1,"4"=1,"5"=1,"6"=1,"9"=30)
 	overmap_size = 35
 	overmap_event_areas = 34
-	usable_email_tlds = list("torch.ec.scg", "torch.fleet.mil", "freemail.net", "torch.scg")
+	usable_email_tlds = list("torch.ec.scg", "torch.fleet.mil", "freemail.net", "torch.sc", "NTmail.net")
 
 	allowed_spawns = list("Cryogenic Storage", "Cyborg Storage")
 	default_spawn = "Cryogenic Storage"
 
-	station_name  = "\improper SEV Torch"
+	station_name  = "\improper NEV Torch"
 	station_short = "\improper Torch"
 	dock_name     = "TBD"
-	boss_name     = "Expeditionary Command"
+	boss_name     = "Central Command"
 	boss_short    = "Command"
-	company_name  = "Sol Central Government"
-	company_short = "SolGov"
+	company_name  = "NanoTrasen"
+	company_short = "NT"
 
 	map_admin_faxes = list(
-		"NanoTrasen Mission Command",
+		"NanoTrasen Central Command",
 		"NanoTrasen Logistics",
 		"NAP Territory Support",
 		"NAP Special Investigations",
 		"NAP Fugitive Recovery",
-		"Sol Fleet Frontier Outpost Alfa-3",
+		"Solar Navy Frontier Outpost (Closest)",
 		"Ministry of Public Safety",
 		"Emergency Management Bureau",
-		"Secure Routing Service"
+		"Secure Routing Service",
+		"Spacefarer's Union Head Office",
 	)
 
 	//These should probably be moved into the evac controller...

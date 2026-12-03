@@ -251,7 +251,7 @@
 
 	name = "National Associated Police"
 	name_short = "NAP"
-	email_domain = "torch.nap"
+	email_domain = "torch.sc"
 
 	rank_types = list(
 		/datum/mil_rank/nap/agent
@@ -266,7 +266,7 @@
 
 	name = "Ministry of Public Safety"
 	name_short = "MoPS"
-	email_domain = "torch.mops"
+	email_domain = "torch.sc"
 
 	rank_types = list(
 		/datum/mil_rank/mops/agent
@@ -281,7 +281,7 @@
 
 	name = "Cryptography and Signals Service"
 	name_short = "CSS"
-	email_domain = "torch.css"
+	email_domain = "torch.sc"
 
 	rank_types = list(
 		/datum/mil_rank/css/agent
