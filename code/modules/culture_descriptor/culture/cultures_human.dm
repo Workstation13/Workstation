@@ -13,200 +13,9 @@
 		LANGUAGE_HUMAN_IBERIAN,
 		LANGUAGE_HUMAN_RUSSIAN,
 		LANGUAGE_SPACER,
+		LANGUAGE_GUTTER,
 		LANGUAGE_SIGN
 	)
-
-/singleton/cultural_info/culture/human/martian_surfacer
-	name = CULTURE_HUMAN_MARTIAN
-	description = "You are from the surface of Mars. Raised in one of the many farming communities or one of the great cities such as Olympus. Most of the surfacers \
-	are known as Monsians, the largest cultural group on the planet. Most Surfacers have had a decent upbringing and represent the \
-	average level of comfort expected in Sol space. Most surfacers are like many across the galaxy, though a few harbour rivalries with other Martian cultural \
-	groups or are generally overly proud of their heritage, as is the case with the Gideons, to the point that they constantly refer to it."
-	economic_power = 1
-
-/singleton/cultural_info/culture/human/martian_tunneller
-	name = CULTURE_HUMAN_MARSTUN
-	description = "You are one of the people of the UnderCities of Mars. The UnderCities, originally built as 'temporary' living space while the cities above them \
-	were constructed, have since grown far beyond their original scope and have now spread out underneath the red planet. Tunnellers, despite typically having access \
-	to the same amenities and services as Surfacers are somewhat poorer than their aboveground brethren as a result of their less desirable locale as well as a strong \
-	criminal presence stemming from centuries of poor policing and a focus on the surface by the martian government. Most Tunnellers are resilient, though distrusting \
-	and wary of outsiders, and tend to strongly dislike non-Martians."
-	economic_power = 0.9
-
-/singleton/cultural_info/culture/human/luna_poor
-	name = CULTURE_HUMAN_LUNAPOOR
-	description = "You are from Luna, a natural satellite of Earth and home to some of the richest, mostly highly cultured or influential people humanity has. Unfortunately, you are most certainly not one of them. \
-	While Luna is known for its richness, the arts, culture and old money, it is also home to a sizeable population of working poor or middle-lower income persons. Typically the corporate employees \
-	of one of the various corporations, persons hired in service roles in one of the many prefectures or a resident of New Vegas. The 'poor' of Luna typically resent the rich because of their \
-	financial, cultural and political power and influence over their lives."
-	economic_power = 1
-	language = LANGUAGE_HUMAN_SELENIAN
-
-/singleton/cultural_info/culture/human/luna_rich
-	name = CULTURE_HUMAN_LUNARICH
-	description = "You are from Luna, Earths only natural satellite and home to some of the richest, most highly cultured, or influential people of humanity. Fortunately for you, you are one of this elite and well \
-	off class of people. The rich of Luna are politically and economically influential not just in Luna, but in the various corporations, organizations and government bodies of the SCG. \
-	Luna's upper class isn't equal; generally divided between new, corporate money and old, dynastic money; many members of the old dynasties look down on the newly wealthy. \
-	Much of the elite of Luna is embroiled in 'The Game' a state of political manoeuvring and intrigue among various factions and persons of influence and power \
-	with implications far beyond the squabbles of the prefectures."
-	economic_power = 1.3
-	language = LANGUAGE_HUMAN_SELENIAN
-
-/singleton/cultural_info/culture/human/venusian_upper
-	name = CULTURE_HUMAN_VENUSIAN
-	description = "You are from one of the many zones of Venus. Floating high above the ground of the planet on massive platforms, you are one of the many who live on one of the most decadent locations in the \
-	SCG. As a Venusian, you know luxury, wealth and entertainment. Primarily a tourist destination, many of the permanent residents work in the tourism industry and are notably middle-income. \
-	Those above are exceptionally wealthy: being hotel, casino, resort owners, politicians, bankers or rich retirees."
-	economic_power = 1.4
-
-/singleton/cultural_info/culture/human/venusian_surfacer
-	name = CULTURE_HUMAN_VENUSLOW
-	description = "You are from the surface of Venus, one of many employed in mining, industry and services industries. Venusian Surfacers are fairly poor, especially compared to Zoners and \
-	have far lower standards of living than those above. A hardy people who spend much of their time working in mostly unpleasant conditions in order to prop up the society above, \
-	surfacers are a people who value hard work, solidarity, unity and democracy. Unfortunately, while they support noble ideals, the reality of their situation does not always \
-	match them, and much of the surface of Venus finds itself rife with organised crime, separatist groups and other criminal organisations."
-	economic_power = 0.9
-
-/singleton/cultural_info/culture/human/belter
-	name = CULTURE_HUMAN_BELTER
-	description = "You are from Ceres. The people of Ceres and the wider asteroid belt are colloquially known as 'Belters.' Traditionally a people rooted in the mining industry, \
-	the belters of today are primarily engaged in the mechanical services, engineering, shipbuilding and maintenance industries. Belters are quite varied, and something of a melting \
-	pot owing to the sheer number of transient workers, hauler crews and government and corporate employees basing themselves around the great shipyards of Ceres. This has led to belter \
-	culture being mainly about embracing change, new people and new experiences, as well as a sense of pride in their work, as the reputation of Ceres shipbuilding is widely known across \
-	human space."
-	economic_power = 1
-
-
-/singleton/cultural_info/culture/human/kuiper_insider
-	name = CULTURE_HUMAN_KUIPERI
-	description = "You are from one of many habitations of the Kuiper belt. The eventual economic and social decay of Pluto, and its surroundings, has resulted in much of the zone's infrastructure \
-	being unstable or outright falling apart. Coupled with rampant corruption and the growing mold of organised (and unorganised) crime across much of the region has left the people of the \
-	Kuiper belt with something of a seedy reputation, with citizens often being viewed with disrepute. The people themselves, too, may not be unanimous at all times with a core community centered around \
-	the descendents of the original colonists. While having a stronger foothold due to their lengthy ties to the SEZ's society and economy, they are often less diverse than the 'Outsiders'. \
-	More often than not being able to trace their lineage directly back to Earth. This can often cause caustic, dissonant ideals, as compared to the rest of their Solar comrades. \
-	While some may monotonously belong to the zone's stagnant class, other 'Insiders' may have roots to corporate backgrounds, owing to the initial colonisation and exploitation of Kuiper."
-	economic_power = 0.8
-	secondary_langs = list (LANGUAGE_HUMAN_EURO,
-		LANGUAGE_HUMAN_CHINESE,
-		LANGUAGE_HUMAN_ARABIC,
-		LANGUAGE_HUMAN_INDIAN,
-		LANGUAGE_HUMAN_IBERIAN,
-		LANGUAGE_HUMAN_RUSSIAN,
-		LANGUAGE_SPACER,
-		LANGUAGE_GUTTER,
-		LANGUAGE_SIGN)
-
-/singleton/cultural_info/culture/human/kuiper_outsider
-	name = CULTURE_HUMAN_KUIPERO
-	description = "You are from one of the many habitations of the Kuiper belt. While you were not a part of the initial collapse of the Zone, the effects of it are still felt all the same. \
-	The stagnancy and neglect of the Zone has brought with it many opportunities for cheaper housing, and has made for an excellent haven for refugees looking for work. \
-	Outsiders tend to be a more diverse demographic as compared to the Insiders, with many of them being descendents of employees on long-term tenures, or of families looking for cheap residence. \
-	Most Outsiders tend to have a similar outlook of their home as that of the Insiders - with the Expeditionary Corps and Fleet being lucrative and comparitively easy ways to source a life outside the Kuiper belt."
-	economic_power = 0.7
-	secondary_langs = list (LANGUAGE_HUMAN_EURO,
-		LANGUAGE_HUMAN_CHINESE,
-		LANGUAGE_HUMAN_ARABIC,
-		LANGUAGE_HUMAN_INDIAN,
-		LANGUAGE_HUMAN_IBERIAN,
-		LANGUAGE_HUMAN_RUSSIAN,
-		LANGUAGE_SPACER,
-		LANGUAGE_GUTTER,
-		LANGUAGE_SIGN)
-
-/singleton/cultural_info/culture/human/earthling
-	name = CULTURE_HUMAN_EARTH
-	description = "You are from Earth, home of humanity. Earth culture is much as it has been for centuries, with the old nation states, while no longer politically important, still \
-	culturally significant to many humans across the galaxy, as all trace their roots to somewhere on the planet. While not as geographically diverse as they were in the past, most \
-	countries have at least two arcologies which make up much of the population, with the remaining humans living in small villages or from one of the many nature preserve communes. \
-	The long recovery period of Earth has resulted in much of the population being environmentally aware and heavily conservationist, eager to avoid past mistakes. Most Earthers are \
-	a content folk who see themselves as close to nature and keepers of the heritage of humanity."
-	economic_power = 1.1
-
-/singleton/cultural_info/culture/human/ceti_north
-	name = CULTURE_HUMAN_CETIN
-	description = "You are from the northern pole of Ceti Epsilon. Likely living in one of the claustrophobic concrete jungles like the city of Icon, \
-	Solar citizens hailing from the North generally enjoy higher opportunities for better jobs, and lead a more comfortable lifestyle \
-	compared to those from the Interstates and South. \
-	Icon is also the technological capital of Ceti Epsilon, with education and the latest tech easily available to Northern Cetites."
-	economic_power = 1.3
-
-/singleton/cultural_info/culture/human/ceti_south
-	name = CULTURE_HUMAN_CETIS
-	description = "You are from the southern pole of Ceti Epsilon. Likely living in one of the smog-ridden cities like the region's capital, Scadde, or in one of the outer townships. \
-	Solar citizens hailing from the South live a less comfortable and connected lifestyle compared to those from the North, but still have plenty of opportunities to make something of their lives. \
-	Scadde is a hub for specialised and unspecialised blue collar labour, and the site for the Tau Ceti system's Hephaestus Industries headquarters."
-	economic_power = 1.2
-
-/singleton/cultural_info/culture/human/ceti_interstate
-	name = CULTURE_HUMAN_CETII
-	description = "The stretch between the north and south poles of Ceti Epsilon is collectively referred to as the Ceti Interstate Municipal Region. Those living across this sweltering desert usually do so out of necessity rather than choice. \
-	The majority of industry in the region is made up of mining operations, hydroponic farms, and independent businesses \
-	between the two poles. \
-	The region is sparsely populated both by hopeful entrepreneurs and those who benefit from the lack of coverage by settlement police authorities or planetary defense forces."
-	economic_power = 1.0
-
-/singleton/cultural_info/culture/human/foster
-	name = CULTURE_HUMAN_FOSTER
-	description = "Foster's World was once considered too cold and desolate for habitation, but decades of inhabitance by the Fostermen has turned it into a productive and popular destination. \
-	Fostermen are traditionally noted for their resourcefulness and motivation, as well as a preference for being in colder environments. \
-	Snow is second nature to people from Foster's World, and they've made a name for themselves exploring and fishing its thermal oceans. "
-	economic_power = 1.1
-
-/singleton/cultural_info/culture/human/tadmor
-	name = CULTURE_HUMAN_TADMOR
-	description = "Tadmor is one of the SCG's more successful colonial projects, and its culture is rich and dignified as a result. \
-	Mostly living in the fissures of the desert world, Tadmorians are most famous for their cultural Pacifism, with their aversion to participation in \
-	the Gaia Conflict being seen by all residents as either a proud moment or a stain in the planets rich, Mars-rooted history. "
-	economic_power = 1.2
-
-/singleton/cultural_info/culture/human/iolaus
-	name = CULTURE_HUMAN_IOLAUS
-	description = "An old colonial project of the Terran Commonwealth that survived a period of forced isolation, Iolaus has declared itself the capital of the fledgeling and jingoistic Frontier Alliance. \
-	Many Iolan refugees are now trapped outside the Copernican Blockade, but whether they are loyal or treasonous all Iolans share a long history of self reliance, \
-	a strong sense of personal work ethic, and the cultural notion that individuals are cogs in a machine that serves a greater and protective purpose. "
-	economic_power = 0.7
-
-/singleton/cultural_info/culture/human/brahe
-	name = CULTURE_HUMAN_BRAHE
-	description = "Hailing from the ocean world of Brahe, Brahite culture is one of corporate dominance and academic prowess. Valuing research and education as well as  \
-	an exploratory spirit, Brahites find themselves cut off from their homeworld by the Copernican Blockade, and their relationship to the fledgeling Frontier Alliance  \
-	is equal parts strained and symbiotic."
-	economic_power = 1.0
-
-/singleton/cultural_info/culture/human/eos
-	name = CULTURE_HUMAN_EOS
-	description = "The largest population center in the Helios system, Eosic people have had their culture dominated by the history of the Gaia Conflict for the last   \
-	several decades. The destruction of the Helios Gateway is a well ingrained cultural memory, and as such many Eosics are raised with a strong sense of nationalism and an  \
-	intimate connection with the Sol Defense Forces."
-	economic_power = 0.8
-
-/singleton/cultural_info/culture/human/pirx_high
-	name = CULTURE_HUMAN_PIRXL
-	description = "The owning classes of the Yuodu City Administrative District are often called 'the Lords of Pirx' due to their domination of the cities property, government, utilities \
-	and institutions. Disconnect from the Solar Core and years of unchallenged ownership has led them to become largely conservative and reactionary, with emphasis placed on \
-	traditional ways of life and family legacy."
-	economic_power = 1.1
-
-/singleton/cultural_info/culture/human/pirx_bug
-	name = CULTURE_HUMAN_PIRXB
-	description = "The Bugeaters, named for the prevalence of insect protien within the Yuodu City Administrative District, make up the majority of the population of Pirx Prime. \
-	Renting and working the real estate within the tented canyon, they are known for speaking in a slurred, exotic dialect that makes them incredibly distinct. Their domestic diets and \
-	fashion make them recognizable as outsiders to the majority of Solar citizens."
-	economic_power = 0.8
-
-/singleton/cultural_info/culture/human/pirx_frontier
-	name = CULTURE_HUMAN_PIRXF
-	description = "The Pirx Frontier Coalition is often considered the last frontier of Sol space. Known for a rugged sense of adventure and a connection to nature, the people who inhabit \
-	the uncharted jungles of Pirx Prime are often considered backwater in terms of technology, education, and customs. Their existence is shaped by the warm air of the Basking Tree rainforest that \
-	dominates the green planet, and the myriad of exotic life found in its freshwater system."
-	economic_power = 0.7
-
-/singleton/cultural_info/culture/human/theia
-	name = CULTURE_HUMAN_THEIA
-	description = "Theia is an inhabited system on the borders of the Sol Central Government known primarily for being the headquarters of the Third Fleet. \
-	Located strategically at the gateway closest to several key frontier systems, Theia became known early on as a strategic chokepoint worth defending. \
-	Today, military and civilian personnel alike call the Theia system home and work tirelessly to maintain it as the Fortress of Sol. "
-	economic_power = 1.1
 
 /singleton/cultural_info/culture/human/offworld
 	name = CULTURE_HUMAN_OFFWORLD
@@ -217,16 +26,6 @@
 	economic_power = 0.9
 	language = LANGUAGE_SPACER
 
-// NON SCG BELOW
-
-/singleton/cultural_info/culture/human/magnitka
-	name = CULTURE_HUMAN_MAGNITKA
-	description = "Magnitka often gives birth to rough-hewn, sturdy citizens with its austere political and environmental climate, and many are often well-sought for the \
-	independent (and government) economic and production sectors of the two larger human nations. While it is difficult to acquire residency for a Magnitkan in Solar space due to the hazy political environment, \
-	those who have been a part of the volunteer military force have no chance at all. Employees with Magnitkan blood may belong to the planet's Spacer culture, often at the lower rung of the social ladder - or the more \
-	well connected, upper rung, with outsourcing and in-house job opportunities varying in quality and quantity for both."
-	economic_power = 0.8
-
 /singleton/cultural_info/culture/human/spacer
 	name = CULTURE_HUMAN_SPACER
 	description = "Across all political lines in human space, there are people who are born and raised in the void between worlds. You are from one of the myriad space stations, orbital platforms, long haul freighters, \
@@ -235,93 +34,6 @@
 	mobile, rarely satisfied with settled life. They almost universally know how to live and work in the void and take to such jobs more readily than their planet-bound counterparts."
 	economic_power = 1
 	language = LANGUAGE_SPACER
-
-/singleton/cultural_info/culture/human/confederate_terra
-	name = CULTURE_HUMAN_CONFED_TERRA
-	description = "You are from the core of the Gilgamesh Colonial Confederation. Being from the Confederation's capital, your people embody what it means to be a part of the GCC. \
-	Unfortunately, the years since the war have not been easy on Terra, and the long period of economic recovery has not made life easy. The people of Terra are typically employed \
-	in the military, industrial, government or service sectors, with an emphasis being placed on mandatory military service. Terrans today are generally poor, bitter and a somewhat broken people angry and \
-	resentful about their loss in the Gaia Conflict. An upbringing from Terra emphasises an odd mix of service to the state, liberalism and militarism."
-	language = LANGUAGE_HUMAN_RUSSIAN
-	economic_power = 1.1
-
-/singleton/cultural_info/culture/human/confederate_zemlya
-	name = CULTURE_HUMAN_CONFED_ZEMLYA
-	description = "You are from the core of the Gilgamesh Colonial Confederation. Being from Gilgamesh's Industrial Capital, your people embody what it means to be a part of the working class GCC. \
-	Unfortunately, the years since the war have not been easy on Zemlya and the long period of economic recovery has not made life easy. The people of Zemlya are typically employed \
-	in the vast industrial sector. Less patriotic then those from Terra itself, Zemlyans are still an extremely proud people who have pride in their industrial and working class origins."
-	language = LANGUAGE_HUMAN_RUSSIAN
-	economic_power = 1.0
-
-/singleton/cultural_info/culture/human/confederate_sestris
-	name = CULTURE_HUMAN_CONFED_SESTRIS
-	description = " You are from the Union of Sestris and Bratis - second only to Gilgamesh in terms of political and economic power within the GCC, \
-	citizens of Sestris enjoy a generally high standard of living and many can be found within the ranks of the ICCG Defense Forces. Those from Amelie, \
-	within Sestris itself are immensely proud of their Franco heratige, with many holding on to some of their cultural roots. "
-	language = LANGUAGE_HUMAN_RUSSIAN
-	economic_power = 1.3
-
-/singleton/cultural_info/culture/human/confederate_putkari
-	name = CULTURE_HUMAN_CONFED_PUTKARI
-	description = "You are from Putkari in the Baroda system. Settled in the wake of the Terran Commonwealth's exploration Boom, Putkari was abandoned by \
-	the SCG following its founding and left to die. Embracing the newly founded GCC, Putkari has been a loyal and devoted member of the Confederation \
-	ever since. Extremely hostile to the SCG ever since its abandonment, Putkarians are some of the most vocal within the Confederation in terms of \
-	resentment of the loss in the Gaia Conflict, many beat the war drums and fan the fires of jingoism in hopes of one day enacting a form of vengance. "
-	language = LANGUAGE_HUMAN_INDIAN
-	economic_power = 0.7
-
-/singleton/cultural_info/culture/human/confederate_altair
-	name = CULTURE_HUMAN_CONFED_ALTAIR
-	description = "You are from Altair. Once a free economic zone, the breaking of the moon of Qabil brought sweeping and more authoritarian change to Altair. \
-	One of the more materially wealthy members of the Confederation outside of the Founders, Altarians are not overly interested in the Confederation as a whole, \
-	with most choosing to be public workers such as paramedics or infastructure maintainers for the duration of their mandatory state service."
-	language = LANGUAGE_HUMAN_ARABIC
-	economic_power = 1.0
-
-/singleton/cultural_info/culture/human/confederate_penglai
-	name = CULTURE_HUMAN_CONFED_PENGLAI
-	description = "You are from Penglai, a traditionalist world within the Gilgamesh Colonial Confederation. A small world with a marginal atmosphere  \
-	breathable by its inhabitants, its main economic contribution to the confederation is in its abundant rare earth element deposits. Another \
-	colony that was in need of support following the founding of the SCG, Pengali is a content member of the Confederation while keeping their own traditions alive. "
-	language = LANGUAGE_HUMAN_CHINESE
-	economic_power = 0.8
-
-/singleton/cultural_info/culture/human/confederate_providence
-	name = CULTURE_HUMAN_CONFED_PROVIDENCE
-	description = "You are from Providence, settled originally by private ventures. Providence's planet of Atlanticus developed a booming space station industry, \
-	resulting in the construction of three mega-space-complexes within the system. Bolstered by a flood of working class immigrants and research funding following \
-	their entry to the Confederation, those from Providence are typically quite pleased with their position within the Confederation, though many still choose to \
-	emigrate elsewhere in hopes of finding work outside of the industrial or scientific sectors. "
-	language = LANGUAGE_HUMAN_RUSSIAN
-	economic_power = 1.0
-
-/singleton/cultural_info/culture/human/confederate_valy
-	name = CULTURE_HUMAN_CONFED_VALY
-	description = "You are from Valy, the 'black sheep' of the Confederation. Brought into the Confederation when Valy's civil war was ended by the GCN's intervention \
-	Valy has possessed a resistance to the Confederation ever since. The emergence of the Frontier Alliance has emboldened these resistance actions, with \
-	public desires to join the Alliance only being held back by the Confederation's continued presence. Those from Valy are typically quite bitter about their present \
-	situation, with many who choose to emigrate continuing to support efforts to bring about the Alliance's agenda in 'freeing Valy from its shackles'. "
-	language = LANGUAGE_HUMAN_RUSSIAN
-	economic_power = 0.6
-
-/singleton/cultural_info/culture/human/confederate_colony
-	name = CULTURE_HUMAN_CONFEDO
-	description = "You are from the outskirts of the Gilgamesh Colonial Confederation. Confederates have a mixed view of their nation state, raging from strong nationalism to resentment for the state, but \
-	they all have the legacy of resource extraction and mandatory conscription in common. Being from a nation of conscripts means that Confederates are often resourceful and experienced, \
-	having grown to cope with the horrors of dysfunctional economics and mandatory military service. Confederates today are generally poor, bitter and somewhat broken people, angry and \
-	resentful about their loss in the Gaia Conflict. Colonial Confederation education emphasizes service to the state, liberalism and militarism."
-	language = LANGUAGE_HUMAN_RUSSIAN
-	economic_power = 0.7
-
-/singleton/cultural_info/culture/human/gaia
-	name = CULTURE_HUMAN_GAIAN
-	description = "Gaia is the sole planet in the Galilei system, serving as the DMZ between the Sol Central Government and the Independent Colonial Confederation of Gilgamesh. \
-	It is an agricultural world, though various conflicts across the planet's surface have left it scarred. The planet is divided into Sol-Controlled Gaian Administrative Area \
-	and Independent-Guided Protectorate of Gaia, with the International City of New Venice remaining a neutral zone inside the DMZ that circles the planet's equator. \
-	The planet's population remain divided even more then 10 years after the Gaia Conflict. While Gaia is divided, the current Mayor of New Venice serves as a vital mediator \
-	between the galactic superpowers. The Gaian People are tired of war, and long to see their families once again; They suffered hard twenty years prior, and will not let themselves suffer again."
-	language = LANGUAGE_HUMAN_IBERIAN
-	economic_power = 1.0
 
 /singleton/cultural_info/culture/human/other
 	name = CULTURE_HUMAN_OTHER
@@ -340,6 +52,231 @@
 /singleton/cultural_info/culture/human/vatgrown
 	name = CULTURE_HUMAN_VATGROWN
 	description = "You were grown in a vat, either as clone or as a gene-adapt, and your outlook diverges from baseline humanity accordingly."
+
+/singleton/cultural_info/culture/human/earth
+	name = CULTURE_HUMAN_EARTH
+	description = "You hail from Earth, the home of humanity and the capital of the Solar Confederation. While Earthers are statistically one of the least \
+	likely peoples to take to the stars, Earth's gargantuan population of over ten billion ensures they are well-represented in the spacefaring industry. \
+	Life in the Solar capital is comfortable, although heavily surveilled and policed. Population density is extremely high, with urban areas covering most \
+	habitable land. While global warming has largely ceased, the equatorial regions of Earth are still generally uninhabitable. Earth boasts that it has \
+	largely been able to reestablish and stabilize its ecology, but critics cite this had only been achieved by outsourcing pollution and resource extraction to other planets."
+	economic_power = 1.1
+
+/singleton/cultural_info/culture/human/luna
+	name = CULTURE_HUMAN_LUNA
+	description = "You hail from Luna, Earth's only natural satellite. A historically-precedented tax haven, most corporate headquarters are on Luna, right where they were founded.\
+	Almost every item that is shipped to Earth goes via Luna, and Luna is the home of the Cargo Worker's Union, the oldest union still operating. The wealthy of Luna are numerous, \
+	and are constantly jockeying with each other for power over the moon's politics, and by extension, the wider Solar economy."
+	economic_power = 1.3
+
+/singleton/cultural_info/culture/human/mars
+	name = CULTURE_HUMAN_MARS
+	description = "You hail from Mars, the first planet to be colonized by Earth and the second most populous planet in the Sol system. A center for heavy manufacturing \
+	processes deemed too polluting for Earth, Mars is an industrial powerhouse second only to Earth itself. Martian culture is heavily affected by the civil war, where Mars \
+	sided with the rebels against Earth. Although heavily outnumbered, Mars held its own for almost a year before being overrun, and remained a theater of asymmetric warfare \
+	for the first half of the war. Despite modern Martian politicians going to often self-destructive lengths to demonstrate their subservience to Earth and the wider Confederation, \
+	Mars never fully shook its rebel image. While Mars once was the subject of great terraforming efforts, the terraforming machinery has fallen into disrepair, causing the \
+	atmosphere to become thinner and less oxygenated over the course of decades."
+	economic_power = 1
+
+/singleton/cultural_info/culture/human/venus
+	name = CULTURE_HUMAN_VENUS
+	description = "You hail from Venus, likely in one of its cloud cities. Venus relies on tourism and gambling to pull in enough money to (literally) keep its cities afloat. \
+	The planet has a long history of organized crime, and the Venusian mob is one of the oldest in the Confederation, running gambling dens, loan-sharking, and going through \
+	corrupt union officials to embezzle pension funds. Crime on the streets of Venus is getting worse and worse and criminal organizations flee to Venus to escape crackdowns \
+	happening elsewhere in Sol. Venus is also a center of spirituality for Sol and the wider Confederation, with the planet a declared holy site for various esoteric sects \
+	across human space."
+	economic_power = 1
+
+/singleton/cultural_info/culture/human/belt
+	name = CULTURE_HUMAN_BELT
+	description = "You hail from Sol's Asteroid Belt, a large collection of barren rocks between Mars and Jupiter. The Belt is not one unified political entitiy, instead \
+	asteroids are grouped together into asteroid families by shared orbital characteristics. While they are a somewhat popular stopping point for travel to the outer Solar \
+	system, the shipping channel doesn't enrich any one asteroid family nearly as much as it does Mars or Jupiter, and most asteroid families are essentially puppet states \
+	of Mars or Jupiter depending roughly on proximity. This division between Mars and Jupiter-aligned asteroids become more pronounced in the civil war, as Jupiter remained \
+	loyal while Mars rebelled. Some of the most intense space warfare of the civil war occured in the Belt, and the asteroid families have yet to reconcile."
+	economic_power = 0.8
+
+/singleton/cultural_info/culture/human/outer_planets
+	name = CULTURE_HUMAN_OUTER
+	description = "You hail from one of many natural or artificial satellites of the gas and ice giants of Sol. Residents of the outer planets tend to be somewhat transient, \
+	shuffling between the four with the flow of trade. The economy is based primary around the mining of hydrogen and various volatiles for the production of ship fuel, and \
+	the shipping of fuel to the inner Solar system. Confederate fleet presence is near-ubquitious, as the Uranus-Jupiter shipping lane is vital to the entire Confederation."
+	economic_power = 1
+
+/singleton/cultural_info/culture/human/kuiper
+	name = CULTURE_HUMAN_KUIPER
+	description = "You hail from Sol's Kuiper Belt, a collection of barren, icy rocks past the orbit of Neptune. The Kuiper Belt is not one political entity, or really a \
+	political force in Sol at all, as its population is miniscule and sparse, even including trans-Neptunian objects not technically part of the Kuiper belt. The Kuiper \
+	Belt has the dubious honor of being the only place where pirates can exist in the Sol system without being destroyed in short order, and is where most of the pirates \
+	of the Asteroid Belt fled in the aftermath of the civil war. Most settlements in the Kuiper belt are small, subsistence communities."
+	economic_power = 0.6
+
+/singleton/cultural_info/culture/human/freyr
+	name = CULTURE_HUMAN_FREYR
+	description = "You hail from Freyr, jewel of the Ran system. Colonized as part of the first wave of expansion from Sol, it is by far the most promising Earth-like \
+	planet found so far. The planet has an almost identical climate to an idealized Earth, although it lacks any fauna besides various pests and domesticated animals \
+	brought from Earth. With over one billion people, Freyr is a major financial hub, and is the backbone of the Confederation's agricultural sector. An upbringing on \
+	Freyr places emphasis on a mix of outdoorsmanship and service to the state. Freyr produces almost as many military officers as Mars. Freyrans tend to be prejudiced \
+	against 'Spacers', broadly, due to the influx of refugees from the gas giant Aegir since the civil war."
+	economic_power = 1.1
+
+/singleton/cultural_info/culture/human/aegir
+	name = CULTURE_HUMAN_AEGIR
+	description = "You hail from one of the satellites of Aegir, a Jupiter-like planet in the Ran system. Colonized as part of the first wave of expansion from Sol, \
+	Aegir is a major logistics hub, as all goods going in or out of the system will generally have to perform an Aegir gravity assist. Aegir has been in the midst \
+	of a brutal economic recession since the civil war, as more than half of the population fled or was killed. While the propaganda of Ran's government still \
+	glorifies service in its military, Aegirians are much more wary than other citizens of Ran."
+	economic_power = 0.7
+
+/singleton/cultural_info/culture/human/itreskyoth
+	name = CULTURE_HUMAN_TRESKIE
+	description = "You hail from Itreskyoth, a moon of Aegir of the Ran system. Distinct from Aegir's other satellites, Itreskyoth's far orbit and extreme climate \
+	has rendered its society insular. The moon has a surface atmospheric pressure fourteen times that of Earth, which, combined with its cold temperatures, allow \
+	for a complex carbon cycle that resembles Earth's water cycle. The current population, known as 'Itreskyothers' or, to Aegirians, 'Treskies', are semi-nomadic, \
+	surviving by scavenging the extensive network of abandoned military habitats that dot the moon's surface. Itreskyothers live in pressure saturation, needing \
+	only a supply of breathing gas and cold weather clothing to survive the surface conditions and follow an enigmatic religion. Itreskyothers have a strong \
+	taboo around sharing details of their faith with outsiders. They rarely leave the moon, although those that do tend to cite exile or holy pilgrimage."
+	economic_power = 0.5
+
+/singleton/cultural_info/culture/human/laufey
+	name = CULTURE_HUMAN_LAUFEY
+	description = "You hail from Laufey, the largest rock in Ran's outer belt. Colonized during the first wave of expansion from Sol, Laufey has been a \
+	secondary stopping point for ships entering the Ran system that are in some way unable to complete the Aegir gravity assist for most of its history. \
+	In the wake of the civil war, the notoriously reclusive administrator declared Laufey a free port, and the battered Ran defence forces were \
+	unwilling to oppose this. While citizens are still surveilled in accordance with Confederate law, Laufey takes a libertarian stance on many issues, \
+	with a private transport, healthcare, and electrical system. Laufey's main market has been described as an 'arms bazaar', and the minor planet is \
+	also the place for extreme medical treatments and cosmetic surgeries that would be illegal elsewhere."
+	economic_power = 1
+
+/singleton/cultural_info/culture/human/bakkhos
+	name = CULTURE_HUMAN_BAKKHOS
+	description = "You are from Bakkhos, a warm planet orbiting Teegarden's Star. Colonized during the first wave of expansion from Sol, Bakkhos \
+	has an eccentric climate. While the atmosphere is at a safe pressure, only the poles are a safe temperature, and the planet's rotation is chaotic, \
+	speeding up, slowing down, or even stopping altogether due to the gravitational influence of Khimaira, producing severe and frequent storms. \
+	The planet's main industry is boutique produce, especially luxury wine. This has created wine cartels that use violence to oust small-scale \
+	farmers and include illegal additives in their product. Bakkhos is also a popular location for second homes due to its tropical climate, \
+	straining its already limited supply of land."
+	economic_power = 0.9
+
+/singleton/cultural_info/culture/human/khimaira
+	name = CULTURE_HUMAN_KHIMAIRA
+	description = "You are from Khimaira, an Archean planet orbiting Teegarden's Star. The surface temperature and air pressure are lethally high \
+	and most of the planet is covered in a deep water ocean, colored green by iron (II) oxide. The only land is the occasional volcanic island chain. \
+	Locals are divided into tightly-knit subcultures on an island-by-island basis. Currently, the planet is suffering extreme gentrification, as \
+	corprations buy up what little land there is to turn into exclusive resorts for wealthy adrenaline junkies."
+	economic_power = 0.7
+
+/singleton/cultural_info/culture/human/diomedes
+	name = CULTURE_HUMAN_DIOMEDES
+	description = "You are from Diomedes, a Titan-like planet orbiting Teegarden's star. Diomedes is the industrial, financial, and military \
+	center of the system, and the system capital. Cybernetics and robotics are the planet's speciality, with a massive body-modding scene and \
+	market for robots and electronics. Gray market robot fights are a popular pastime, and are held in most major cities. The planet also has \
+	a strong military tradition, being the home of the Diomedean Guard, a historical elite defence force that defected to the loyalist side \
+	in the civil war and almost single-handedly turned the tides of battle against the rebel-aligned military junta in power at the time."
+	economic_power = 1
+
+/singleton/cultural_info/culture/human/rocinante
+	name = CULTURE_HUMAN_ROCINANTE
+	description = "You hail from one of the satellites of Rocinante, the closest gas giant to Cervantes. Rocinante has an atmosphere with \
+	plenty of water clouds, and recieves a similar UV intensity to Earth, making it an ideal location for agriculture and atmosphere \
+	mining. Most residents of the Rocinante system are involved in fuel processing or hydroponics agriculture, tirelessly producing \
+	for the rest of the Cervantes system."
+	economic_power = 0.9
+
+/singleton/cultural_info/culture/human/quijote
+	name = CULTURE_HUMAN_QUIJOTE
+	description = "You hail from one of the satellites of Quijote, second closest gas giant to Cervantes and the star system capital. \
+	The largest satellite, Ingenio, is a shirtsleeve world that only requires a supply of breathing gas for surface exposure, allowing \
+	it to become a massive population center. Quijote is the only planet in the Cervantes system to have seen an economic boom after \
+	the civil war, as massive ore deposits were found on the surface, causing in an influx of migrants from other planets. It is also a \
+	home of scientific innovation, with the University of Ingenio being the most prestigious outside of Sol, although it is mostly enagaged \
+	in researching megaprojects at the behest of the Cervantean monarchy."
+	economic_power = 1.1
+
+/singleton/cultural_info/culture/human/sancho
+	name = CULTURE_HUMAN_SANCHO
+	description = "You hail from the Sanchuelos, the local name for the many satellites of Sancho, the furthest gas giant from Cervantes. \
+	While the Sanchuelos once had a functioning mining economy, the discovery of ore deposits on Ingenio have caused business to slowly \
+	dry up. Absent of any other industries, the Sanchuelos have become destitute, the many mining towns becoming almost anarchic. The \
+	density of Sancho's rings also make them an ideal location for criminals and insurgents to hide from the authorities. Crime has gone \
+	through the roof since the civil war, and the Sanchuelos have become the home of the Gunpowder Plot, an insurgent group that seeks to \
+	overthrow the monarchy of Cervantes."
+	economic_power = 0.75
+
+/singleton/cultural_info/culture/human/xingtian
+	name = CULTURE_HUMAN_XINGTIAN
+	description = "You are from Xingtian, a rocky planet orbiting close to Red Emperor. Tidally locked and airless, Xingtian has been \
+	a barren mining colony for most of its history. During the civil war, Xingtian was heavily bombarded by rebel forces, which has \
+	resulted in the people of Xingtian feeling that the Premier of Red Emperor had purposefully used them as a sacrifice, leading to \
+	mass protests and blockade that has lasted until only a few years ago. This has caused a humanitarian crisis, as the miniscule \
+	mining economy has been unable to compete with Huaxu, resulting in some of the most impoverished conditions in charted space."
+	economic_power = 0.5
+
+/singleton/cultural_info/culture/human/jingwei
+	name = CULTURE_HUMAN_JINGWEI
+	description = "You are from Jingwei, an ocean planet orbiting Red Emperor. As the planet is tidally locked, most of the ocean \
+	is frozen, except for an 'Eye' of warm water. Most of Jingwei's settlements are built onto a reinforced, icy coast, or as island \
+	cities. The planet is politically and economically dominated by maritime shipping unions, to the point where it's almost impossible \
+	to get work without going through a union, and all representatives sent to the Solar Congress are chosen from prominent union \
+	officials. Jingwei is granted a lot of political independence from the rest of the Red Emperor system, and there is a strong \
+	economic rivalry between Huaxi and Jingwei, as well as some degree of mutual cultural prejudice, as Jingweians view Huaxuans \
+	as too subservient to their Premier, as well as complicit in interplanetary-scale corruption. Jingwei's warmer climate near \
+	the center of the Eye are used by the Red Emperor Cartel to grow opium, making the planet a key part of the Confederation's \
+	narcotics trade."
+	economic_power = 1.1
+
+/singleton/cultural_info/culture/human/huaxu
+	name = CULTURE_HUMAN_HUAXU
+	description = "You are from Huaxu, a cold, rocky planet orbiting Red Emperor and the system capital. Huaxu is a major manufacturing \
+	and financial center, supported by the massive Fuxi Shipyards and Nuwa Special Manufacturing Concern, based on the planet's two small \
+	natural satellites. Citizens of Huaxu tend to be the most loyal to the Premier of Red Emperor, enjoying a practically negligible \
+	unemployment rate (often at the expense of industrial efficiency), and affordable housing. There is a strong economic rivalry between \
+	Huaxu and Jingwei, as well as some degree of mutual cultural prejudice, as Huaxuans view Jingweians as political extremists, as well as \
+	complicit in interplanetary-scale drugs trafficking."
+	economic_power = 1.1
+
+/singleton/cultural_info/culture/human/veles
+	name = CULTURE_HUMAN_VELES
+	description = "You hail from Veles, the only inhabited satellite of Mokosh, a hot mini-Neptune in the Perun system. A scorched, \
+	barren rock, Veles has always relied on the meager atmosphere mining prospects of Mokosh to prop up its economy. Exploiting Perun's \
+	weak security situation, pirates have settled on Veles to intercept fuel tankers going to Lyada, as well as bulk freighters from \
+	Dazhbog. While Veles is loosely under the jurisdiction of the Perun system and has its own local government, it is understood that \
+	any governor that threatens the moon's criminal underworld will be removed in short order. Veles also has an extensive and largely \
+	unregulated gambling industry."
+	economic_power = 0.8
+
+/singleton/cultural_info/culture/human/lyada
+	name = CULTURE_HUMAN_LYADA
+	description = "You hail from Lyada, an arid, rocky planet in the Perun system. Although it is de jure the system capital, it is \
+	economically eclipsed by Svetovit in almost every measure. Most of the planet's surface is an uninhabitable desert, with only the \
+	poles being suitable for permanent settlement. What little arable land there is has to produce food for the rest of the system. \
+	While the planet has no seas, it is tectonically active and has many incredibly deep canyons and tall mountain ranges that make it \
+	a popular location for danger tourism, although banditry on the desert trails drives off most."
+	economic_power = 0.9
+
+/singleton/cultural_info/culture/human/svetovit
+	name = CULTURE_HUMAN_SVETOVIT
+	description = "You hail from Svetovit, an arid but otherwise Earth-like planet in the Perun system. It is one of the few truly \
+	self-sufficient planets, and broadly the most productive planet on the frontier. Svetovit is politically independent from the \
+	rest of the Perun system, instead governed by a council-communist state. Ideals of patriotism and isolationism are heavily \
+	pushed on Svetoviters from an early age. Svetoviters leaving their planet are rare due to both the social stigma and the \
+	legal requirement for all departures from the planet to be approved by the state. The planet is constantly under threat from piracy, \
+	even worse than the rest of the Perun system, and all Svetoviters are required to serve at least a year in the armed forces upon \
+	reaching the age of eighteen."
+	economic_power = 1
+
+/singleton/cultural_info/culture/human/ishkur
+	name = CULTURE_HUMAN_ISHKUR
+	description = "You are from one of the satellites of Ishkur, a gas giant orbiting El in the El and Ashera Binary System. \
+	Ishkur's extremely eccentric orbit causes it to fluctuate between temperatures similar to Sol's Jupiter and much hotter \
+	than Sol's Mercury in so-called 'periapsis events'. During these events, most electrical devices must either be shut down \
+	or are destroyed by the intense magnetic flux. This also allows clouds of vaporized metals to enter Ishkur's atmosphere, \
+	which is harvested by specialized atmosphere-mining vessels from Ishkur Concern to produce an extremely pure extract. \
+	There is a rush of activity in the wake of periapsis events as warm temperatures simplify surface operations on Ishkur's \
+	satellites, both legal and illegal. Most settlements around Ishkur are directly owned or sponsored by Ishkur Concern, and \
+	the system is a practical corporatocracy."
+	economic_power = 0.8
 
 /singleton/cultural_info/culture/human/vatgrown/sanitize_name(name)
 	return sanitizeName(name, allow_numbers=TRUE)

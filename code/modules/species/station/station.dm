@@ -4,11 +4,7 @@
 	primitive_form = "Monkey"
 	unarmed_types = list(/datum/unarmed_attack/stomp, /datum/unarmed_attack/kick, /datum/unarmed_attack/punch, /datum/unarmed_attack/bite)
 	description = "Humanity originated in the Sol system, and over the last three centuries has spread \
-	colonies across a wide swathe of space. They hold a wide range of forms and creeds.<br/><br/> \
-	The two largest human governments are the Sol Central Government and the Gilgamesh Colonial Confederation, \
-	which are currently locked in a cold war. Many other human states exist, however - these include the Frontier \
-	Alliance, a loose collection of planets which has recently seceded from the Sol Central Government; \
-	Magnitka, an independent authoritarian planet; and many other minor colonies."
+	colonies across a wide swathe of space. They hold a wide range of forms and creeds.<br/><br/>"
 	assisted_langs = list(LANGUAGE_NABBER)
 	min_age = 18
 	max_age = 100
@@ -24,41 +20,32 @@
 
 	available_cultural_info = list(
 		TAG_CULTURE = list(
-			CULTURE_HUMAN_MARTIAN,
-			CULTURE_HUMAN_MARSTUN,
-			CULTURE_HUMAN_LUNAPOOR,
-			CULTURE_HUMAN_LUNARICH,
-			CULTURE_HUMAN_VENUSIAN,
-			CULTURE_HUMAN_VENUSLOW,
-			CULTURE_HUMAN_BELTER,
-			CULTURE_HUMAN_KUIPERI,
-			CULTURE_HUMAN_KUIPERO,
-			CULTURE_HUMAN_MAGNITKA,
 			CULTURE_HUMAN_EARTH,
-			CULTURE_HUMAN_CETIN,
-			CULTURE_HUMAN_CETIS,
-			CULTURE_HUMAN_CETII,
+			CULTURE_HUMAN_LUNA,
+			CULTURE_HUMAN_MARS,
+			CULTURE_HUMAN_VENUS,
+			CULTURE_HUMAN_BELT,
+			CULTURE_HUMAN_OUTER,
+			CULTURE_HUMAN_KUIPER,
+			CULTURE_HUMAN_FREYR,
+			CULTURE_HUMAN_AEGIR,
+			CULTURE_HUMAN_TRESKIE,
+			CULTURE_HUMAN_LAUFEY,
+			CULTURE_HUMAN_BAKKHOS,
+			CULTURE_HUMAN_KHIMAIRA,
+			CULTURE_HUMAN_DIOMEDES,
+			CULTURE_HUMAN_ROCINANTE,
+			CULTURE_HUMAN_QUIJOTE,
+			CULTURE_HUMAN_SANCHO,
+			CULTURE_HUMAN_XINGTIAN,
+			CULTURE_HUMAN_JINGWEI,
+			CULTURE_HUMAN_HUAXU,
+			CULTURE_HUMAN_VELES,
+			CULTURE_HUMAN_LYADA,
+			CULTURE_HUMAN_SVETOVIT,
+			CULTURE_HUMAN_ISHKUR,
 			CULTURE_HUMAN_SPACER,
 			CULTURE_HUMAN_OFFWORLD,
-			CULTURE_HUMAN_THEIA,
-			CULTURE_HUMAN_CONFED_TERRA,
-			CULTURE_HUMAN_CONFED_ZEMLYA,
-			CULTURE_HUMAN_CONFED_SESTRIS,
-			CULTURE_HUMAN_CONFED_PUTKARI,
-			CULTURE_HUMAN_CONFED_ALTAIR,
-			CULTURE_HUMAN_CONFED_PENGLAI,
-			CULTURE_HUMAN_CONFED_PROVIDENCE,
-			CULTURE_HUMAN_CONFED_VALY,
-			CULTURE_HUMAN_CONFEDO,
-			CULTURE_HUMAN_FOSTER,
-			CULTURE_HUMAN_PIRXL,
-			CULTURE_HUMAN_PIRXB,
-			CULTURE_HUMAN_PIRXF,
-			CULTURE_HUMAN_TADMOR,
-			CULTURE_HUMAN_IOLAUS,
-			CULTURE_HUMAN_BRAHE,
-			CULTURE_HUMAN_EOS,
-			CULTURE_HUMAN_GAIAN,
 			CULTURE_HUMAN_OTHER
 		)
 	)
@@ -180,19 +167,10 @@
 			HOME_SYSTEM_OTHERSKRELL
 		),
 		TAG_FACTION = list(
-			FACTION_EXPEDITIONARY,
-			FACTION_CORPORATE,
+			FACTION_SOL_CENTRAL,
+			FACTION_UNION,
 			FACTION_NANOTRASEN,
-			FACTION_PCRC,
-			FACTION_HEPHAESTUS,
-			FACTION_DAIS,
-			FACTION_SKRELL_QERRVOAL,
-			FACTION_SKRELL_QALAOA,
-			FACTION_SKRELL_YIITALANA,
-			FACTION_SKRELL_KRRIGLI,
-			FACTION_SKRELL_QONPRRI,
-			FACTION_SKRELL_OTHERSKRELLFAC,
-			FACTION_SKRELL_OTHERSDTF,
+			FACTION_SECRETPOLICE,
 			FACTION_OTHER
 		),
 		TAG_RELIGION = list(
