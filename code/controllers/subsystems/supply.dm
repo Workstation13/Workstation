@@ -1,6 +1,6 @@
 SUBSYSTEM_DEF(supply)
 	name = "Supply"
-	wait = 0.5 MINUTES // Each fire is one account transaction, so pay the stipend in larger, less frequent chunks.
+	wait = 5 MINUTES // Each fire is one account transaction, so pay the stipend in larger, less frequent chunks.
 	priority = SS_PRIORITY_SUPPLY
 	//Initializes at default time
 	flags = SS_NO_TICK_CHECK
@@ -24,7 +24,7 @@ SUBSYSTEM_DEF(supply)
 	var/list/donelist = list()
 	var/list/master_supply_list = list()
 	//shuttle movement
-	var/movetime = 0
+	var/movetime = 1200
 	var/datum/shuttle/autodock/ferry/supply/shuttle
 	var/list/point_source_descriptions = list(
 		"time" = "Base station supply",
@@ -45,7 +45,7 @@ SUBSYSTEM_DEF(supply)
 		"total" = "Total" // If you're adding additional point sources, add it here in a new line. Don't forget to put a comma after the old last line.
 	)
 	var/list/fines = list()
-	var/base_fine_delay = 0 MINUTES
+	var/base_fine_delay = 10 MINUTES
 	var/fine_delay = 0
 	var/last_fine = 0
 	var/resell_penalty = 0.5 //multiplier for price of miscellaneous items sold
