@@ -272,7 +272,7 @@
 
 /obj/item/storage/box/ammo/smg
 	name = "box of SMG magazines - subsonic"
-	startswith = list(/obj/item/ammo_magazine/smg_quad/ap = 7)
+	startswith = list(/obj/item/ammo_magazine/smg_quad = 7)
 
 
 /obj/item/storage/box/ammo/smg/rubber
