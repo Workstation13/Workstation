@@ -46,9 +46,9 @@
 	icon_state = "helmcover_nt"
 
 
-/obj/item/clothing/accessory/helmet_cover/pcrc
-	name = "\improper PCRC helmet cover"
-	desc = "A fabric cover for armored helmets. This one is colored navy blue and has a tag in the back with the words PROXIMA CENTAURI RISK CONTROL printed in cyan lettering on it."
+/obj/item/clothing/accessory/helmet_cover/ntpmc
+	name = "\improper PMC helmet cover"
+	desc = "A fabric cover for armored helmets. This one is colored navy blue and has a tag in the back with the words PARAGON MILITARY CORPORATION printed in cyan lettering on it."
 	icon_state = "helmcover_pcrc"
 
 

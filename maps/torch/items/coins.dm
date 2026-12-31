@@ -82,14 +82,14 @@
 	icon_state = "error"
 
 
-/obj/item/material/coin/challenge/misc/pcrc
+/obj/item/material/coin/challenge/misc/ntpmc
 	default_material = MATERIAL_GOLD
-	name = "\improper PCRC challenge coin"
+	name = "\improper PMC challenge coin"
 	icon_state = "pcrc"
 	desc = {"\
-		A challenge coin issued by Proxima Centauri Risk Control \
-		to its operatives. On the front are the letters "PC" in the \
-		Greek alphabet against the PCRC corporate color scheme, and \
+		A challenge coin issued by Paragon Military Corporation \
+		to its operatives. On the front are the letters "PMaC" in the \
+		Greek alphabet against the PMC corporate color scheme, and \
 		on the back is a Spartan shield with the motto, "IF NOT US, \
 		THEN WHO?"\
 	"}

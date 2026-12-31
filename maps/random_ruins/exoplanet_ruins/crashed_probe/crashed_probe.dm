@@ -1,7 +1,7 @@
 #include "../../../../packs/factions/scgec/_pack.dm"
 
 /datum/map_template/ruin/exoplanet/crashed_probe
-	name = "Expeditionary Probe"
+	name = "Union Probe"
 	id = "crashed_probe"
 	description = "An abandoned ancient STL automated survey drone."
 	suffixes = list("crashed_probe/crashed_probe.dmm")

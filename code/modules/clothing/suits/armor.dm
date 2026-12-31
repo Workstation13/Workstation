@@ -201,9 +201,9 @@
 	desc = "An synthetic armor vest colored in a vintage brown."
 	icon_state = "detvest"
 
-/obj/item/clothing/suit/armor/vest/pcrc
+/obj/item/clothing/suit/armor/vest/ntpmc
 	name = "contractor armored vest"
-	desc = "A synthetic armor vest. This one is marked with the crest of Proxima Centauri Risk Control, a private security firm."
+	desc = "A synthetic armor vest. This one is marked with the crest of Paragon Military Corporation, a private security firm and subsidiary of NanoTrasen."
 	icon_state = "pcrcvest"
 
 /obj/item/clothing/suit/armor/vest/press
@@ -247,7 +247,7 @@
 	desc = "A synthetic armor vest with COMMANDER printed in silver lettering on the chest. This one has added webbing and ballistic plates."
 	icon_state = "secwebvest"
 
-/obj/item/clothing/suit/storage/vest/pcrc
+/obj/item/clothing/suit/storage/vest/ntpmc
 	name = "contractor heavy armored vest"
 	desc = "A synthetic armor vest with PRIVATE SECURITY printed in cyan lettering on the chest. This one has added webbing and ballistic plates."
 	icon_state = "pcrcwebvest"

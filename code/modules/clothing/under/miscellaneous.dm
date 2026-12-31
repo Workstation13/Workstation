@@ -548,21 +548,6 @@
 	species_restricted = null
 	body_parts_covered = 0
 
-/obj/item/clothing/under/pcrc
-	name = "\improper PCRC uniform"
-	desc = "A uniform belonging to Proxima Centauri Risk Control, a private security firm."
-	icon_state = "pcrc"
-	item_state = "jensensuit"
-	worn_state = "pcrc"
-	gender_icons = 1
-
-/obj/item/clothing/under/pcrcsuit
-	name = "\improper PCRC suit"
-	desc = "A suit belonging to Proxima Centauri Risk Control, a private security firm. This one looks more formal than its utility counterpart."
-	icon_state = "pcrcsuit"
-	item_state = "jensensuit"
-	worn_state = "pcrcsuit"
-	gender_icons = 1
 
 /obj/item/clothing/under/grayson
 	name = "\improper Grayson overalls"

@@ -37,8 +37,8 @@
 /singleton/hierarchy/outfit/job/torch/crew/command/cmo
 	name = OUTFIT_JOB_NAME("Chief Medical Officer - Torch")
 	l_ear  =/obj/item/device/radio/headset/heads/cmo
-	uniform = /obj/item/clothing/under/solgov/utility/expeditionary/officer/medical
-	shoes = /obj/item/clothing/shoes/dutyboots
+	uniform = /obj/item/clothing/under/rank/chief_medical_officer
+	shoes = /obj/item/clothing/shoes/white
 	id_types = list(/obj/item/card/id/torch/silver/medical)
 	pda_type = /obj/item/modular_computer/pda/heads/cmo
 	pda_slot = slot_l_store
@@ -46,11 +46,6 @@
 /singleton/hierarchy/outfit/job/torch/crew/command/cmo/New()
 	..()
 	BACKPACK_OVERRIDE_MEDICAL
-
-/singleton/hierarchy/outfit/job/torch/crew/command/cmo/fleet
-	name = OUTFIT_JOB_NAME("Chief Medical Officer - Fleet")
-	uniform = /obj/item/clothing/under/solgov/utility/fleet/medical
-	shoes = /obj/item/clothing/shoes/dutyboots
 
 /singleton/hierarchy/outfit/job/torch/crew/command/chief_engineer
 	name = OUTFIT_JOB_NAME("Chief Engineer - Torch")
@@ -74,7 +69,7 @@
 /singleton/hierarchy/outfit/job/torch/crew/command/cos
 	name = OUTFIT_JOB_NAME("Chief of Security")
 	l_ear = /obj/item/device/radio/headset/heads/cos
-	uniform = /obj/item/clothing/under/solgov/utility/expeditionary/officer/security
+	uniform = /obj/item/clothing/under/ntpmcsuit
 	shoes = /obj/item/clothing/shoes/dutyboots
 	id_types = list(/obj/item/card/id/torch/silver/security)
 	pda_type = /obj/item/modular_computer/pda/heads/hos
@@ -91,7 +86,7 @@
 /singleton/hierarchy/outfit/job/torch/passenger/workplace_liaison
 	name = OUTFIT_JOB_NAME("Workplace Liaison")
 	l_ear = /obj/item/device/radio/headset/heads/torchntcommand
-	uniform = /obj/item/clothing/under/suit_jacket/corp
+	uniform = /obj/item/clothing/under/suit_jacket/corp/nanotrasen
 	shoes = /obj/item/clothing/shoes/laceup
 	id_types = list(/obj/item/card/id/torch/passenger/corporate/liaison)
 	pda_type = /obj/item/modular_computer/pda/heads/paperpusher
@@ -101,14 +96,14 @@
 	name = OUTFIT_JOB_NAME("Magistrate")
 	l_ear = /obj/item/device/radio/headset/headset_com
 	uniform = /obj/item/clothing/under/rank/internalaffairs/plain/solgov
-	suit = /obj/item/clothing/suit/storage/toggle/suit/black
+	suit = /obj/item/clothing/suit/judgerobe
 	shoes = /obj/item/clothing/shoes/laceup
 	id_types = list(/obj/item/card/id/torch/crew/representative)
 	pda_type = /obj/item/modular_computer/pda/heads/paperpusher
 
-/singleton/hierarchy/outfit/job/torch/crew/command/sea/fleet
-	name = OUTFIT_JOB_NAME("Bosun - Fleet")
-	uniform = /obj/item/clothing/under/solgov/utility/fleet/command
+/singleton/hierarchy/outfit/job/torch/crew/command/bosun
+	name = OUTFIT_JOB_NAME("Bosun")
+	uniform = /obj/item/clothing/under/solgov/utility/expeditionary/officer/command
 	shoes = /obj/item/clothing/shoes/dutyboots
 	l_ear = /obj/item/device/radio/headset/sea
 	id_types = list(/obj/item/card/id/torch/crew/sea)

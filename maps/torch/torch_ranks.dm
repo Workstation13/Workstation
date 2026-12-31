@@ -20,8 +20,8 @@
 		/datum/mil_branch/scga,
 		/datum/mil_branch/auf,
 		/datum/mil_branch/nt,
-		/datum/mil_branch/nt/union,
-		/datum/mil_branch/nt/security,
+		/datum/mil_branch/nt_union,
+		/datum/mil_branch/nt_security,
 	)
 
 	spawn_branch_types = list(
@@ -38,8 +38,8 @@
 		/datum/mil_branch/scga,
 		/datum/mil_branch/auf,
 		/datum/mil_branch/nt,
-		/datum/mil_branch/nt/union,
-		/datum/mil_branch/nt/security,
+		/datum/mil_branch/nt_union,
+		/datum/mil_branch/nt_security,
 	)
 
 	species_to_branch_blacklist = list(
@@ -316,9 +316,9 @@
 		/datum/mil_rank/nt/liaison
 	)
 
-/datum/mil_branch/nt/union
+/datum/mil_branch/nt_union
 	name = "Unionized Spacefarer"
-	name_short = "UN"
+	name_short = "SFU"
 
 	rank_types = list(
 		/datum/mil_rank/nt/deck/captain,
@@ -350,7 +350,7 @@
 		/datum/mil_rank/nt/eng/trainee
 	)
 
-/datum/mil_branch/nt/security
+/datum/mil_branch/nt_security
 	name = "Private Security Contractor"
 	name_short = "PMC"
 
@@ -664,65 +664,82 @@
 /datum/mil_rank/nt/contractor
 	name = "General Contractor"
 
+// Union
+
 /datum/mil_rank/nt/deck/captain
 	name = "Captain"
 	name_short = "CAPT"
+	sort_order = 160
 
 /datum/mil_rank/nt/deck/first_mate
 	name = "First Officer"
 	name_short = "1OF"
+	sort_order = 150
 
 /datum/mil_rank/nt/deck/second_mate
 	name = "Second Officer"
 	name_short = "2OF"
+	sort_order = 130
 
 /datum/mil_rank/nt/deck/third_mate
 	name = "Third Officer"
 	name_short = "3OF"
+	sort_order = 120
 
 /datum/mil_rank/nt/deck/chief
 	name = "Chief Rate"
 	name_short = "CRT"
+	sort_order = 80
 
 /datum/mil_rank/nt/deck/able
 	name = "Able Spacefarer"
 	name_short = "ABLE"
+	sort_order = 40
 
 /datum/mil_rank/nt/deck/spacer
 	name = "Ordinary Spacefarer"
 	name_short = "SPCR"
+	sort_order = 30
 
 /datum/mil_rank/nt/eng/chief
 	name = "Chief Engineer"
 	name_short = "CENG"
+	sort_order = 120
 
 /datum/mil_rank/nt/eng/second_engineer
 	name = "Second Engineer"
 	name_short = "2ENG"
+	sort_order = 40
 
 /datum/mil_rank/nt/eng/third_engineer
 	name = "Third Engineer"
 	name_short = "3ENG"
+	sort_order = 35
 
 /datum/mil_rank/nt/eng/fourth_engineer
 	name = "Fourth Engineer"
 	name_short = "4ENG"
+	sort_order = 30
 
 /datum/mil_rank/nt/eng/trainee
 	name = "Trainee Engineer"
 	name_short = "TENG"
+	sort_order = 20
 
 /datum/mil_rank/nt/sec/chief
 	name = "Chief of Security"
 	name_short = "CSEC"
+	sort_order = 130
 
 /datum/mil_rank/nt/sec/sergeant
 	name = "Sergeant"
 	name_short = "SGT"
+	sort_order = 40
 
 /datum/mil_rank/nt/sec/constable
 	name = "Constable"
 	name_short = "CON"
+	sort_order = 30
 
 /datum/mil_rank/nt/agent
 	name = "NanoTrasen Agent"
@@ -731,19 +748,24 @@
 /datum/mil_rank/nt/med/chief
 	name = "Chief Surgeon"
 	name_short = "CMED"
+	sort_order = 130
 
 /datum/mil_rank/nt/med/surgeon
 	name = "Surgeon"
 	name_short = "SR"
+	sort_order = 40
 
 /datum/mil_rank/nt/med/surgeon_mate
 	name = "Surgeon's Mate"
 	name_short = "SRM"
+	sort_order = 30
 
 /datum/mil_rank/nt/research/chief
 	name = "Chief Researcher"
 	name_short = "CRES"
+	sort_order = 130
 
 /datum/mil_rank/nt/research/researcher
 	name = "Researcher"
 	name_short = "SCI"
+	sort_order = 30

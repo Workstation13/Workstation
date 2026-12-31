@@ -10,7 +10,7 @@
 	BACKPACK_OVERRIDE_RESEARCH_CORP
 
 /singleton/hierarchy/outfit/job/science/rd
-	name = OUTFIT_JOB_NAME("Research Director")
+	name = OUTFIT_JOB_NAME("Research Director - Offship")
 	l_ear = /obj/item/device/radio/headset/heads/rd
 	uniform = /obj/item/clothing/under/rank/research_director
 	shoes = /obj/item/clothing/shoes/brown
@@ -19,7 +19,7 @@
 	pda_type = /obj/item/modular_computer/pda/heads/rd
 
 /singleton/hierarchy/outfit/job/science/scientist
-	name = OUTFIT_JOB_NAME("Scientist")
+	name = OUTFIT_JOB_NAME("Scientist - Offship")
 	uniform = /obj/item/clothing/under/rank/scientist
 	id_types = list(/obj/item/card/id/science)
 	suit = /obj/item/clothing/suit/storage/toggle/labcoat/science

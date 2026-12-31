@@ -64,8 +64,8 @@
 	desc = "A helmet with 'CORPORATE SECURITY' printed on the back in red lettering."
 	icon_state = "helmet_nt"
 
-/obj/item/clothing/head/helmet/pcrc
-	name = "\improper PCRC helmet"
+/obj/item/clothing/head/helmet/ntpmc
+	name = "\improper PMC helmet"
 	desc = "A helmet with 'PRIVATE SECURITY' printed on the back in cyan lettering."
 	icon_state = "helmet_pcrc"
 

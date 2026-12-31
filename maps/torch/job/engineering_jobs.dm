@@ -12,7 +12,7 @@
 	ideal_character_age = 40
 	outfit_type = /singleton/hierarchy/outfit/job/torch/crew/engineering/senior_engineer
 	allowed_branches = list(
-		/datum/mil_branch/nt/union
+		/datum/mil_branch/nt_union
 	)
 	allowed_ranks = list(
 		/datum/mil_rank/nt/eng/second_engineer,
@@ -66,7 +66,7 @@
 		)
 	outfit_type = /singleton/hierarchy/outfit/job/torch/crew/engineering/engineer
 	allowed_branches = list(
-		/datum/mil_branch/nt/union
+		/datum/mil_branch/nt_union
 	)
 	allowed_ranks = list(
 		/datum/mil_rank/nt/eng/third_engineer,
@@ -117,7 +117,7 @@
 
 	outfit_type = /singleton/hierarchy/outfit/job/torch/crew/engineering/engineer
 	allowed_branches = list(
-		/datum/mil_branch/nt/union
+		/datum/mil_branch/nt_union
 	)
 	allowed_ranks = list(
 		/datum/mil_rank/nt/eng/trainee
@@ -172,7 +172,7 @@
 		"Mechsuit Technician")
 	outfit_type = /singleton/hierarchy/outfit/job/torch/crew/engineering/roboticist
 	allowed_branches = list(
-		/datum/mil_branch/nt/union
+		/datum/mil_branch/nt_union
 	)
 	allowed_ranks = list(
 		/datum/mil_rank/nt/eng/third_engineer

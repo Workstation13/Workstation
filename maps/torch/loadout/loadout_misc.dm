@@ -38,7 +38,7 @@
 /datum/gear/trinket/misc_challenge_coin/New()
 	..()
 	var/list/options = list()
-	options["PCRC"] = /obj/item/material/coin/challenge/misc/pcrc
+	options["PMC"] = /obj/item/material/coin/challenge/misc/ntpmc
 	options["SAARE"] = /obj/item/material/coin/challenge/misc/saare
 	options["Maxim"] = /obj/item/material/coin/challenge/misc/maxim
 	gear_tweaks += new /datum/gear_tweak/path (options)

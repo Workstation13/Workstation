@@ -175,7 +175,7 @@
 /datum/gear/head/corporateberet/New()
 	..()
 	var/list/options = list()
-	options += /obj/item/clothing/head/beret/pcrc
+	options += /obj/item/clothing/head/beret/ntpmc
 	options += /obj/item/clothing/head/beret/saare
 	gear_tweaks += new/datum/gear_tweak/path/specified_types_list(options)
 

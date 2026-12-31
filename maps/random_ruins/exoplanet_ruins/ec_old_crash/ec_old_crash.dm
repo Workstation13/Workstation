@@ -1,7 +1,7 @@
 #include "../../../../packs/factions/scgec/_pack.dm"
 
 /datum/map_template/ruin/exoplanet/ec_old_crash
-	name = "Expeditionary Ship"
+	name = "Union Ship"
 	id = "ec_old_wreck"
 	description = "An abandoned ancient STL exploration ship."
 	suffixes = list("ec_old_crash/ec_old_crash.dmm")

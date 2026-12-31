@@ -22,9 +22,9 @@
 	icon_state = "nanotag"
 
 
-/obj/item/clothing/accessory/armor_tag/pcrc
-	name = "\improper PCRC tag"
-	desc = "An armor tag with the words PROXIMA CENTAURI RISK CONTROL printed in cyan lettering on it."
+/obj/item/clothing/accessory/armor_tag/ntpmc
+	name = "\improper PMC tag"
+	desc = "An armor tag with the words PARAGON MILITARY CORPORATION printed in cyan lettering on it."
 	icon_state = "pcrctag"
 
 

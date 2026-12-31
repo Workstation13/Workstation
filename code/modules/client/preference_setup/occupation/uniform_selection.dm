@@ -39,7 +39,7 @@ GLOBAL_LIST_EMPTY(uniform_issued_items)
 			if(user_rank.sort_order >= child.min_rank && user_outfit.min_rank < child.min_rank)
 				user_outfit = child
 		if(department & COM) //user is in command of their department
-			if(user_outfit.children[1])// Command outfit exists
+			if(length(user_outfit.children))// Command outfit exists
 				user_outfit = user_outfit.children[1]
 				for(var/singleton/hierarchy/mil_uniform/child in user_outfit.children) //Check for variants of command outfits
 					if(user_rank.sort_order >= child.min_rank && user_outfit.min_rank < child.min_rank)

@@ -12,7 +12,7 @@
 	ideal_character_age = 35
 	outfit_type = /singleton/hierarchy/outfit/job/torch/crew/supply/deckofficer
 	allowed_branches = list(
-		/datum/mil_branch/nt/union
+		/datum/mil_branch/nt_union
 	)
 	allowed_ranks = list(
 		/datum/mil_rank/nt/deck/able
@@ -52,7 +52,7 @@
 	ideal_character_age = 24
 	outfit_type = /singleton/hierarchy/outfit/job/torch/crew/supply/tech
 	allowed_branches = list(
-		/datum/mil_branch/nt/union
+		/datum/mil_branch/nt_union
 	)
 	allowed_ranks = list(
 		/datum/mil_rank/nt/deck/spacer
@@ -87,7 +87,7 @@
 	minimum_character_age = list(SPECIES_HUMAN = 18)
 	ideal_character_age = 20
 	outfit_type = /singleton/hierarchy/outfit/job/torch/crew/supply/acquisitions
-	allowed_branches = list(/datum/mil_branch/nt/union)
+	allowed_branches = list(/datum/mil_branch/nt_union)
 
 	allowed_ranks = list(
 		/datum/mil_rank/nt/deck/spacer
@@ -128,7 +128,7 @@
 	minimum_character_age = list(SPECIES_HUMAN = 25)
 	ideal_character_age = 35
 	outfit_type = /singleton/hierarchy/outfit/job/torch/crew/supply/acquisitions/acquisition_boss
-	allowed_branches = list(/datum/mil_branch/nt/union)
+	allowed_branches = list(/datum/mil_branch/nt_union)
 	allowed_ranks = list(
 		/datum/mil_rank/nt/deck/able
 	)

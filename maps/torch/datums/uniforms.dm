@@ -2,7 +2,7 @@
 /singleton/hierarchy/mil_uniform/ec
 	name = "Master EC outfit"
 	hierarchy_type = /singleton/hierarchy/mil_uniform/ec
-	branches = list(/datum/mil_branch/expeditionary_corps)
+	branches = list(/datum/mil_branch/nt_union)
 
 	pt_under = /obj/item/clothing/under/solgov/pt/expeditionary
 	pt_shoes = /obj/item/clothing/shoes/black
@@ -10,7 +10,7 @@
 	utility_under = /obj/item/clothing/under/solgov/utility/expeditionary
 	utility_shoes = /obj/item/clothing/shoes/dutyboots
 	utility_hat = /obj/item/clothing/head/soft/solgov/expedition
-	utility_extra = list(/obj/item/clothing/head/beret/solgov/expedition, /obj/item/clothing/head/ushanka/solgov, /obj/item/clothing/suit/storage/hooded/wintercoat/solgov, /obj/item/clothing/shoes/jackboots/unathi)
+	utility_extra = list(/obj/item/clothing/head/beret/solgov/expedition, /obj/item/clothing/head/ushanka/solgov, /obj/item/clothing/suit/storage/hooded/wintercoat/solgov)
 
 	service_over = /obj/item/clothing/suit/storage/solgov/service/expeditionary
 	service_hat = /obj/item/clothing/head/solgov/service/expedition
@@ -61,7 +61,7 @@
 /singleton/hierarchy/mil_uniform/civilian
 	name = "Master civilian outfit"		//Basically just here for the rent-a-tux, ahem, I mean... dress uniform.
 	hierarchy_type = /singleton/hierarchy/mil_uniform/civilian
-	branches = list(/datum/mil_branch/civilian,/datum/mil_branch/solgov)
+	branches = list(/datum/mil_branch/civilian,/datum/mil_branch/solgov,/datum/mil_branch/nt,/datum/mil_branch/mops,/datum/mil_branch/css,/datum/mil_branch/nap)
 
 	service_under = /obj/item/clothing/under/suit_jacket/really_black
 	service_skirt = /obj/item/clothing/under/skirt_c/dress/black
@@ -73,3 +73,16 @@
 	dress_over = /obj/item/clothing/suit/storage/toggle/suit/black
 	dress_shoes = /obj/item/clothing/shoes/dress
 	dress_extra = list(/obj/item/clothing/accessory/waistcoat/black, /obj/item/clothing/under/skirt_c/dress_long/eggshell, /obj/item/clothing/shoes/flats/black)
+
+/singleton/hierarchy/mil_uniform/ntpmc
+	name = "Master PMC outfit"
+	hierarchy_type = /singleton/hierarchy/mil_uniform/ntpmc
+	branches = list(/datum/mil_branch/nt_security)
+
+	utility_under = /obj/item/clothing/under/ntpmcsuit
+	utility_shoes = /obj/item/clothing/shoes/dutyboots
+	utility_hat = /obj/item/clothing/head/utility/ntpmc
+	utility_extra = list(/obj/item/clothing/head/beret/ntpmc)
+
+	service_shoes = /obj/item/clothing/shoes/dress
+	service_extra = list(/obj/item/clothing/accessory/corptie/nanotrasen)

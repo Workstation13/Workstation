@@ -11,7 +11,7 @@
 	supervisors = "the Executive Officer"
 	outfit_type = /singleton/hierarchy/outfit/job/torch/crew/service/chief_steward
 	allowed_branches = list(
-		/datum/mil_branch/nt/union
+		/datum/mil_branch/nt_union
 	)
 	allowed_ranks = list(
 		/datum/mil_rank/nt/deck/able
@@ -50,7 +50,7 @@
 	supervisors = "the Executive Officer"
 	outfit_type = /singleton/hierarchy/outfit/job/torch/crew/service/chaplain
 	allowed_branches = list(
-		/datum/mil_branch/nt/union)
+		/datum/mil_branch/nt_union)
 	allowed_ranks = list(
 		/datum/mil_rank/nt/deck/spacer,
 		/datum/mil_rank/nt/deck/able)
@@ -79,7 +79,7 @@
 		"Janitor")
 	outfit_type = /singleton/hierarchy/outfit/job/torch/crew/service/janitor
 	allowed_branches = list(
-		/datum/mil_branch/nt/union
+		/datum/mil_branch/nt_union
 	)
 	allowed_ranks = list(
 		/datum/mil_rank/nt/deck/spacer
@@ -110,7 +110,7 @@
 	)
 	outfit_type = /singleton/hierarchy/outfit/job/torch/crew/service/cook
 	allowed_branches = list(
-		/datum/mil_branch/nt/union
+		/datum/mil_branch/nt_union
 	)
 	allowed_ranks = list(
 		/datum/mil_rank/nt/deck/spacer
@@ -141,7 +141,7 @@
 	ideal_character_age = 20
 	outfit_type = /singleton/hierarchy/outfit/job/torch/crew/service/crewman
 	allowed_branches = list(
-		/datum/mil_branch/nt/union
+		/datum/mil_branch/nt_union
 	)
 	allowed_ranks = list(
 		/datum/mil_rank/nt/deck/spacer

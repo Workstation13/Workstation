@@ -67,23 +67,23 @@
 	body_parts_covered = 0
 
 /obj/item/clothing/head/solgov/service/expedition
-	name = "expeditionary peaked cap"
-	desc = "A peaked black uniform cap belonging to the SCG Expeditionary Corps."
+	name = "union peaked cap"
+	desc = "A peaked black uniform cap belonging to the Spacefarer's Union."
 	icon_state = "ecdresscap"
 
 /obj/item/clothing/head/solgov/service/expedition/command
-	name = "expeditionary officer's peaked cap"
-	desc = "A peaked black uniform cap belonging to the SCG Expeditionary Corps. This one is trimmed in gold."
+	name = "union officer's peaked cap"
+	desc = "A peaked black uniform cap belonging to the Spacefarer's Union. This one is trimmed in gold."
 	icon_state = "ecdresscap_ofcr"
 
 /obj/item/clothing/head/solgov/service/expedition/captain
-	name = "expeditionary captain's peaked cap"
-	desc = "A gold-trimmed peaked black uniform cap belonging to a Captain of the SCG Expeditionary Corps."
+	name = "union captain's peaked cap"
+	desc = "A gold-trimmed peaked black uniform cap belonging to a Captain of the Spacefarer's Union."
 	icon_state = "ecdresscap_capt"
 
 /obj/item/clothing/head/solgov/service/expedition/senior_command
 	name = "senior expedition officer's peaked cap"
-	desc = "A peaked grey uniform cap belonging to the SCG Expeditionary Corps. This one is trimmed in gold and blue."
+	desc = "A peaked grey uniform cap belonging to the Spacefarer's Union. This one is trimmed in gold and blue."
 	icon_state = "ecdresscap_cdr"
 
 
@@ -185,53 +185,53 @@
 	icon_state = "beret_greensilver"
 
 /obj/item/clothing/head/beret/solgov/expedition
-	name = "expeditionary beret"
-	desc = "A black beret belonging to the SCG Expeditionary Corps. For personnel that are more inclined towards style than safety."
+	name = "union beret"
+	desc = "A black beret belonging to the Spacefarer's Union. For personnel that are more inclined towards style than safety."
 	icon_state = "beret_black"
 
 /obj/item/clothing/head/beret/solgov/expedition/security
-	name = "expeditionary security beret"
-	desc = "An SCG Expeditionary Corps beret with a security crest. For personnel that are more inclined towards style than safety."
+	name = "union security beret"
+	desc = "A Spacefarer's Union beret with a security crest. For personnel that are more inclined towards style than safety."
 	icon_state = "beret_black_security"
 
 /obj/item/clothing/head/beret/solgov/expedition/medical
-	name = "expeditionary medical beret"
-	desc = "An SCG Expeditionary Corps beret with a medical crest. For personnel that are more inclined towards style than safety."
+	name = "union medical beret"
+	desc = "A Spacefarer's Union beret with a medical crest. For personnel that are more inclined towards style than safety."
 	icon_state = "beret_black_medical"
 
 /obj/item/clothing/head/beret/solgov/expedition/engineering
-	name = "expeditionary engineering beret"
-	desc = "An SCG Expeditionary Corps beret with an engineering crest. For personnel that are more inclined towards style than safety."
+	name = "union engineering beret"
+	desc = "A Spacefarer's Union beret with an engineering crest. For personnel that are more inclined towards style than safety."
 	icon_state = "beret_black_engineering"
 
 /obj/item/clothing/head/beret/solgov/expedition/supply
-	name = "expeditionary supply beret"
-	desc = "An SCG Expeditionary Corps beret with a supply crest. For personnel that are more inclined towards style than safety."
+	name = "union supply beret"
+	desc = "A Spacefarer's Union beret with a supply crest. For personnel that are more inclined towards style than safety."
 	icon_state = "beret_black_supply"
 
 /obj/item/clothing/head/beret/solgov/expedition/service
-	name = "expeditionary service beret"
-	desc = "An SCG Expeditionary Corps beret with a service crest. For personnel that are more inclined towards style than safety."
+	name = "union service beret"
+	desc = "A Spacefarer's Union beret with a service crest. For personnel that are more inclined towards style than safety."
 	icon_state = "beret_black_service"
 
 /obj/item/clothing/head/beret/solgov/expedition/exploration
-	name = "expeditionary exploration beret"
-	desc = "An SCG Expeditionary Corps beret with an exploration crest. For personnel that are more inclined towards style than safety."
+	name = "union exploration beret"
+	desc = "A Spacefarer's Union beret with an exploration crest. For personnel that are more inclined towards style than safety."
 	icon_state = "beret_black_exploration"
 
 /obj/item/clothing/head/beret/solgov/expedition/command
-	name = "expeditionary officer's beret"
-	desc = "An SCG Expeditionary Corps beret with a golden crest. For personnel that are more inclined towards style than safety."
+	name = "union officer's beret"
+	desc = "A Spacefarer's Union beret with a golden crest. For personnel that are more inclined towards style than safety."
 	icon_state = "beret_black_command"
 
 /obj/item/clothing/head/beret/solgov/expedition/branch
 	name = "\improper Field Operations beret"
-	desc = "An SCG Expeditionary Corps beret carrying the insignia of the Field Operations section. For personnel that are more inclined towards style than safety."
+	desc = "A Spacefarer's Union beret carrying the insignia of the Field Operations section. For personnel that are more inclined towards style than safety."
 	icon_state = "beret_black_fieldOps"
 
 /obj/item/clothing/head/beret/solgov/expedition/branch/observatory
 	name = "\improper Observatory beret"
-	desc = "An SCG Expeditionary Corps beret carrying the insignia of the Observatory section. For personnel that are more inclined towards style than safety."
+	desc = "A Spacefarer's Union beret carrying the insignia of the Observatory section. For personnel that are more inclined towards style than safety."
 	icon_state = "beret_black_observatory"
 
 /obj/item/clothing/head/beret/solgov/fleet
@@ -312,8 +312,8 @@
 //ushanka
 
 /obj/item/clothing/head/ushanka/solgov
-	name = "expeditionary fur hat"
-	desc = "An SCG Expeditionary Corps synthfur-lined hat for operating in cold environments."
+	name = "union fur hat"
+	desc = "A Spacefarer's Union synthfur-lined hat for operating in cold environments."
 	icon = 'maps/torch/icons/obj/obj_head_solgov.dmi'
 	item_icons = list(slot_head_str = 'maps/torch/icons/mob/onmob_head_solgov.dmi')
 	icon_state = "ecushankadown"

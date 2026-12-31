@@ -52,8 +52,8 @@
 	restricted_accessory_slots = list(ACCESSORY_SLOT_ARMBAND)
 
 /obj/item/clothing/suit/storage/solgov/service/expeditionary
-	name = "expeditionary jacket"
-	desc = "A uniform service jacket belonging to the SCG Expeditionary Corps."
+	name = "union jacket"
+	desc = "A uniform service jacket belonging to the Spacefarer's Union."
 	icon_state = "ecservice_crew"
 
 /obj/item/clothing/suit/storage/solgov/service/expeditionary/command
@@ -204,39 +204,39 @@
 	restricted_accessory_slots = list(ACCESSORY_SLOT_ARMBAND)
 
 /obj/item/clothing/suit/storage/solgov/dress/expedition
-	name = "expeditionary dress coat"
-	desc = "A silver and black dress peacoat belonging to the SCG Expeditionary Corps. Fashionable, for the 25th century at least."
+	name = "union dress coat"
+	desc = "A silver and black dress peacoat belonging to the Spacefarer's Union. Fashionable, for the 25th century at least."
 	icon_state = "ecdress_xpl"
 	item_state = "ecdress_xpl"
 
 /obj/item/clothing/suit/storage/solgov/dress/expedition/senior
-	name = "expeditionary senior's dress coat"
+	name = "union senior's dress coat"
 	icon_state = "ecdress_sxpl"
 	item_state = "ecdress_sxpl"
 
 /obj/item/clothing/suit/storage/solgov/dress/expedition/chief
-	name = "expeditionary chief's dress coat"
+	name = "union chief's dress coat"
 	icon_state = "ecdress_cxpl"
 	item_state = "ecdress_cxpl"
 
 /obj/item/clothing/suit/storage/solgov/dress/expedition/command
-	name = "expeditionary officer's dress coat"
-	desc = "A gold and black dress peacoat belonging to the SCG Expeditionary Corps. The height of fashion."
+	name = "union officer's dress coat"
+	desc = "A gold and black dress peacoat belonging to the Spacefarer's Union. The height of fashion."
 	icon_state = "ecdress_ofcr"
 	item_state = "ecdress_ofcr"
 
 /obj/item/clothing/suit/storage/solgov/dress/expedition/command/cdr
-	name = "expeditionary commander's dress coat"
+	name = "union commander's dress coat"
 	icon_state = "ecdress_cdr"
 	item_state = "ecdress_cdr"
 
 /obj/item/clothing/suit/storage/solgov/dress/expedition/command/capt
-	name = "expeditionary captain's dress coat"
+	name = "union captain's dress coat"
 	icon_state = "ecdress_capt"
 	item_state = "ecdress_capt"
 
 /obj/item/clothing/suit/storage/solgov/dress/expedition/command/adm
-	name = "expeditionary admiral's dress coat"
+	name = "union admiral's dress coat"
 	icon_state = "ecdress_adm"
 	item_state = "ecdress_adm"
 
@@ -301,7 +301,7 @@
 //Misc
 
 /obj/item/clothing/suit/storage/hooded/wintercoat/solgov
-	name = "expeditionary winter coat"
+	name = "union winter coat"
 	icon_state = "coatec"
 	icon = 'maps/torch/icons/obj/obj_suit_solgov.dmi'
 	item_icons = list(slot_wear_suit_str = 'maps/torch/icons/mob/onmob_suit_solgov.dmi')

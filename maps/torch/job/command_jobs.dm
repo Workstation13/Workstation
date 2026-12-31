@@ -7,7 +7,7 @@
 	ideal_character_age = 50
 	outfit_type = /singleton/hierarchy/outfit/job/torch/crew/command/CO
 	allowed_branches = list(
-		/datum/mil_branch/nt/union
+		/datum/mil_branch/nt_union
 	)
 	allowed_ranks = list(
 		/datum/mil_rank/nt/deck/captain
@@ -46,7 +46,7 @@
 	ideal_character_age = 45
 	outfit_type = /singleton/hierarchy/outfit/job/torch/crew/command/XO
 	allowed_branches = list(
-		/datum/mil_branch/nt/union
+		/datum/mil_branch/nt_union
 	)
 	allowed_ranks = list(
 		/datum/mil_rank/nt/deck/first_mate
@@ -188,7 +188,7 @@
 	minimal_player_age = 14
 	outfit_type = /singleton/hierarchy/outfit/job/torch/crew/command/chief_engineer
 	allowed_branches = list(
-		/datum/mil_branch/nt/union
+		/datum/mil_branch/nt_union
 	)
 	allowed_ranks = list(
 		/datum/mil_rank/nt/eng/chief
@@ -242,7 +242,7 @@
 	ideal_character_age = 35
 	outfit_type = /singleton/hierarchy/outfit/job/torch/crew/command/cos
 	allowed_branches = list(
-		/datum/mil_branch/nt/security
+		/datum/mil_branch/nt_security
 	)
 	allowed_ranks = list(
 		/datum/mil_rank/nt/sec/chief
@@ -321,9 +321,9 @@
 	economic_power = 11
 	minimum_character_age = list(SPECIES_HUMAN = 35)
 	ideal_character_age = 45
-	outfit_type = /singleton/hierarchy/outfit/job/torch/crew/command/sea/fleet
+	outfit_type = /singleton/hierarchy/outfit/job/torch/crew/command/bosun
 	allowed_branches = list(
-		/datum/mil_branch/nt/union
+		/datum/mil_branch/nt_union
 	)
 	allowed_ranks = list(
 		/datum/mil_rank/nt/deck/chief
@@ -372,7 +372,7 @@
 	ideal_character_age = 24
 	outfit_type = /singleton/hierarchy/outfit/job/torch/crew/command/bridgeofficer
 	allowed_branches = list(
-		/datum/mil_branch/nt/union
+		/datum/mil_branch/nt_union
 	)
 	allowed_ranks = list(
 		/datum/mil_rank/nt/deck/second_mate,

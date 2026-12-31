@@ -33,7 +33,7 @@
 	suit = /obj/item/clothing/suit/storage/toggle/fr_jacket
 
 /singleton/hierarchy/outfit/job/medical/doctor/surgeon
-	name = OUTFIT_JOB_NAME("Surgeon")
+	name = OUTFIT_JOB_NAME("Surgeon - Offship")
 	uniform = /obj/item/clothing/under/rank/medical/scrubs/blue
 	head = /obj/item/clothing/head/surgery/blue
 
