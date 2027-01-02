@@ -136,11 +136,11 @@
 
 
 /obj/item/card/id/torch/crew/representative
-	job_access_type = /datum/job/representative
+	job_access_type = /datum/job/magistrate
 	detail_color = COLOR_COMMAND_BLUE
 
 /obj/item/card/id/torch/crew/sea
-	job_access_type = /datum/job/sea
+	job_access_type = /datum/job/bosun
 	detail_color = COLOR_COMMAND_BLUE
 	extra_details = list("onegoldstripe")
 

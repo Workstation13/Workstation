@@ -108,9 +108,10 @@ SUBSYSTEM_DEF(jobs)
 
 
 /datum/controller/subsystem/jobs/proc/guest_jobbans(job)
-	for(var/dept in list(COM, MSC, SEC))
-		if(job in titles_by_department(dept))
-			return TRUE
+	if (job == "Magistrate")
+		return TRUE
+	if (job == "Bosun")
+		return TRUE
 	return FALSE
 
 /datum/controller/subsystem/jobs/proc/reset_occupations()

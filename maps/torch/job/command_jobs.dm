@@ -277,7 +277,7 @@
 /datum/job/hos/get_description_blurb()
 	return "You are the Chief of Security. You manage ship security. The Masters at Arms and the Military Police, as well as the Brig Chief and the Forensic Technician. You keep the vessel safe. You handle both internal and external security matters. You are the law. You are subordinate to the captain and the XO. You are expected to know the SCMJ and Sol law and Alert Procedure to a very high degree along with general regulations."
 
-/datum/job/representative
+/datum/job/magistrate
 	title = "Magistrate"
 	department = "Support"
 	department_flag = SPT
@@ -306,10 +306,10 @@
 
 	software_on_spawn = list(/datum/computer_file/program/reports)
 
-/datum/job/representative/get_description_blurb()
+/datum/job/magistrate/get_description_blurb()
 	return "You are the Sol Gov Representative. You are a civilian assigned as both a diplomatic liaison for first contact and foreign affair situations on board. You are also responsible for monitoring for any serious missteps of justice, sol law or other ethical or legal issues aboard and informing and advising the Captain of them. You are a mid-level bureaucrat. You liaise between the crew and corporate interests on board. Send faxes back to Sol on mission progress and important events."
 
-/datum/job/sea
+/datum/job/bosun
 	title = "Bosun"
 	department = "Support"
 	department_flag = SPT
@@ -349,13 +349,14 @@
 		access_teleporter, access_eva, access_bridge, access_all_personal_lockers, access_janitor,
 		access_kitchen, access_cargo, access_RC_announce, access_keycard_auth, access_aquila, access_guppy_helm,
 		access_solgov_crew, access_gun, access_expedition_shuttle, access_guppy, access_senadv, access_hangar, access_torch_fax,
-		access_radio_comm, access_radio_eng, access_radio_med, access_radio_sec, access_radio_serv, access_radio_sup, access_radio_exp
+		access_radio_comm, access_radio_eng, access_radio_med, access_radio_sec, access_radio_serv, access_radio_sup, access_radio_exp,
+		access_mining, access_mining_office, access_mining_station, access_commissary,
 		)
 
 	software_on_spawn = list(/datum/computer_file/program/camera_monitor,
 							 /datum/computer_file/program/reports)
 
-/datum/job/sea/get_description_blurb()
+/datum/job/bosun/get_description_blurb()
 	return "You are the Bosun. You are the highest enlisted person on the ship. You are directly subordinate to the CO. You advise them on enlisted concerns and provide expertise and advice to officers. You are responsible for ensuring discipline and good conduct among enlisted, as well as notifying officers of any issues and \"advising\" them on mistakes they make. You also handle various duties on behalf of the captain and XO. You are an experienced enlisted person, very likely equal only in experience to the captain and XO. You know the regulations better than anyone."
 
 /datum/job/bridgeofficer
